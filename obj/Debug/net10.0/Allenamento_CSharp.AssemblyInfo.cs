@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Allenamento_CSharp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+09fe4a30ff364be2f04e0e04ce1b8d3cfd711be1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4331f60287316730ab5c63527cb085952fc0b4ed")]
 [assembly: System.Reflection.AssemblyProductAttribute("Allenamento_CSharp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Allenamento_CSharp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
